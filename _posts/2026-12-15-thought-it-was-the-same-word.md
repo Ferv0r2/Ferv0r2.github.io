@@ -2,8 +2,8 @@
 title: "같은 말인 줄 알았는데"
 description: "인공지능실습 기말을 준비하다 보니 수업 용어가 실무와 온톨로지 공부에서 쓰던 말로 바뀌어 들렸어요. 정밀도와 재현율은 그대로 맞았고, 가중치와 정규화는 어긋났어요. 어긋난 곳에서 어텐션을 다시 이해한 과정을 그림과 함께 정리했어요."
 author: Ferv0r2
-date: 2026-12-14 09:00:00 +0900
-last_modified_at: 2026-12-14 09:00:00 +0900
+date: 2026-12-15 09:00:00 +0900
+last_modified_at: 2026-12-15 09:00:00 +0900
 categories: [ai, ml]
 tags: [learning, evaluation, precision, recall, attention, softmax]
 render_with_liquid: false
