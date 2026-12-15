@@ -4,7 +4,7 @@ description: "아틀라스는 백서에서 관계를 먼저 정의하는 하향�
 author: Ferv0r2
 date: 2026-12-06 17:00:00 +0900
 last_modified_at: 2026-12-06 17:00:00 +0900
-categories: [growth, work]
+categories: [ai, knowledge-graph]
 tags: [knowledge-graph, ontology, rag]
 render_with_liquid: false
 image:
